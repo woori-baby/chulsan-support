@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chulsan-support.netlify.app/sitemap.xml

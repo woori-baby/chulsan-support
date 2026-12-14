@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF2EE"/><stop offset="1" stop-color="#FFFDF9"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD2C4"/><stop offset="1" stop-color="#FFD2C4" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="260" fill="url(#bg)"/>
+<circle cx="1010" cy="70" r="200" fill="url(#glow)"/>
+<circle cx="170" cy="250" r="180" fill="url(#glow)"/>
+<path d="M0 214c120 0 120-34 240-34s120 34 240 34 120-34 240-34 120 34 240 34 120-34 240-34v80H0Z" fill="#FFFFFF" opacity=".55"/>
+<g transform="translate(876,42) scale(2.6)" opacity=".95">
+<rect x="12" y="6" width="24" height="36" rx="6.5" fill="#FFE3DE"/><rect x="16.5" y="10.5" width="15" height="7.5" rx="2.2" fill="#FFFDF9" stroke="#E8836B" stroke-width="2"/><circle cx="19" cy="24" r="1.7" fill="#E8836B" stroke="none"/><circle cx="24" cy="24" r="1.7" fill="#E8836B" stroke="none"/><circle cx="29" cy="24" r="1.7" fill="#A9D8F5" stroke="none"/><circle cx="19" cy="29.5" r="1.7" fill="#A9D8F5" stroke="none"/><circle cx="24" cy="29.5" r="1.7" fill="#A8DED4" stroke="none"/><circle cx="29" cy="29.5" r="1.7" fill="#CBB9F0" stroke="none"/><path d="M17.5 35.5h13" stroke="#E8836B" stroke-width="2.2"/>
+</g>
+<g transform="translate(818,150) scale(1.5)" opacity=".95">
+<path d="M22 8 25.4 19.6 37 23 25.4 26.4 22 38 18.6 26.4 7 23 18.6 19.6Z" fill="#FFDCD2"/><path d="M36 32 37.6 37 42.5 38.6 37.6 40.2 36 45.2 34.4 40.2 29.5 38.6 34.4 37Z" fill="#FFE9B8" stroke="#D9A93E" stroke-width="1.8"/><circle cx="38" cy="12" r="2.4" fill="#A8DED4" stroke="none"/><circle cx="10" cy="9" r="1.8" fill="#CBB9F0" stroke="none"/>
+</g>
+<g fill="none" stroke="#E8836B" stroke-opacity=".35" stroke-width="4" stroke-linecap="round">
+<path d="M700 60c-10-10-26-6-28 4-2 10 10 18 28 30 18-12 30-20 28-30-2-10-18-14-28-4Z" fill="#FFD2C4" fill-opacity=".5"/>
+<path d="M760 190l4 12 12 4-12 4-4 12-4-12-12-4 12-4Z" fill="#FFD2C4" fill-opacity=".6"/>
+</g>
+<g fill="#FFD2C4" opacity=".85"><circle cx="640" cy="120" r="7"/><circle cx="600" cy="196" r="5"/><circle cx="1120" cy="212" r="6"/><circle cx="90" cy="70" r="5"/></g>
+</svg>
