@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://woori-baby.github.io/chulsan-support/sitemap.xml
